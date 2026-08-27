@@ -1,0 +1,4 @@
+# Une URL YouTube par ligne. Les lignes vides ou commençant par # sont ignorées.
+# Exemples :
+https://www.youtube.com/watch?v=dQw4w9WgXcQ
+https://youtu.be/9bZkp7q19f0
