@@ -1,19 +1,19 @@
 # youtube-transcript-scraper
 
-Script Python pour télécharger en masse les transcriptions de vidéos YouTube depuis une liste d'URLs.
+Python script to bulk-download YouTube video transcripts from a list of URLs.
 
-## Fonctionnalités
+## Features
 
-- Lecture d'un fichier `.txt` contenant une URL YouTube par ligne
-- Téléchargement parallèle (`--workers`)
-- Sélection de langue avec fallback (`--lang fr,en`)
-- Gestion des erreurs : sous-titres désactivés, vidéo indisponible, aucune transcription
-- Export en `.txt` par vidéo dans un dossier de sortie configurable
+- Reads a `.txt` file containing one YouTube URL per line
+- Parallel downloads (`--workers`)
+- Language selection with fallback (`--lang fr,en`)
+- Error handling: subtitles disabled, video unavailable, no transcript
+- Exports one `.txt` per video into a configurable output folder
 
 ## Stack
 
 - Python 3.11+
-- `youtube-transcript-api` — accès aux sous-titres YouTube sans API key
+- `youtube-transcript-api` — access to YouTube subtitles without an API key
 
 ## Installation
 
@@ -24,21 +24,21 @@ pip install -r requirements.txt
 ## Usage
 
 ```bash
-# Fichier urls.txt : une URL ou ID vidéo par ligne, # pour commenter
+# urls.txt file: one video URL or ID per line, # to comment
 python scraper.py urls.txt
 
 # Options
 python scraper.py urls.txt --workers 10 --lang fr,en,de --output transcripts/
 ```
 
-Format du fichier d'entrée :
+Input file format:
 
 ```
 https://www.youtube.com/watch?v=dQw4w9WgXcQ
 dQw4w9WgXcQ
-# Commentaire ignoré
+# Ignored comment
 ```
 
-## Licence
+## License
 
-MIT — voir [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
